@@ -75,14 +75,14 @@ PPS: I bought the game, but i would wait to buy it again.. there are some things
 
 = ScreenShots =
 
-http://s16.postimg.org/xtvq09p11/Start.png
+image::http://s16.postimg.org/xtvq09p11/Start.png[start]
 
-http://s16.postimg.org/fpspfmrcl/Character.png
+image::http://s16.postimg.org/fpspfmrcl/Character.png[start]
 
-http://s16.postimg.org/va03661h1/loading.png
+image::http://s16.postimg.org/va03661h1/loading.png[start]
 
-http://s16.postimg.org/m7blz51px/Login.png
+image::http://s16.postimg.org/m7blz51px/Login.png[start]
 
-http://s16.postimg.org/xky5acc8l/Login2.png
+image::http://s16.postimg.org/xky5acc8l/Login2.png[start]
 
-http://s16.postimg.org/ke8patgj9/Login3.png
+image::http://s16.postimg.org/ke8patgj9/Login3.png[start]
