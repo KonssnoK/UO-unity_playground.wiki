@@ -10,13 +10,22 @@ As you scroll down you will see improvements in the rendering, that's because sc
 
 = Details =
 
-http://imageshack.us/a/img200/278/uo7.png
-http://imageshack.us/a/img849/9172/uo8.png
-http://imageshack.us/a/img69/6943/uo15cl.png
-http://imageshack.us/a/img855/5462/uo15ec.png
-http://imageshack.us/a/img191/9374/uo17.png
-http://img23.imageshack.us/img23/3251/uo18.png
-http://imageshack.us/a/img209/9570/uo19.png
+image::http://imageshack.us/a/img200/278/uo7.png[http://imageshack.us/a/img200/278/uo7.png]
+
+image::http://imageshack.us/a/img849/9172/uo8.png[http://imageshack.us/a/img849/9172/uo8.png]
+
+image::http://imageshack.us/a/img69/6943/uo15cl.png[http://imageshack.us/a/img69/6943/uo15cl.png]
+
+image::http://imageshack.us/a/img855/5462/uo15ec.png[http://imageshack.us/a/img855/5462/uo15ec.png]
+
+image::http://imageshack.us/a/img191/9374/uo17.png[http://imageshack.us/a/img191/9374/uo17.png]
+
+image::http://img23.imageshack.us/img23/3251/uo18.png[http://img23.imageshack.us/img23/3251/uo18.png]
+
+image::http://imageshack.us/a/img209/9570/uo19.png[http://imageshack.us/a/img209/9570/uo19.png]
+
 Some mountain and forest with correct terrain texture:
-http://imageshack.us/a/img600/6338/fz6.png
-http://imageshack.us/a/img197/9283/r32f.png
+
+image::http://imageshack.us/a/img600/6338/fz6.png[http://imageshack.us/a/img600/6338/fz6.png]
+
+image::http://imageshack.us/a/img197/9283/r32f.png[http://imageshack.us/a/img197/9283/r32f.png]
