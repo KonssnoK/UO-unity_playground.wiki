@@ -21,23 +21,23 @@ What will you find here:
   * UO:SA Loader 2.3 - Supports 4.0.30.0+ clients. As usual i am not responsable for the use you make of the program, it was written for educational purpose. No source will be given. UO:SA Loader does no more contains Encryption removal option for enhanced client since version 2.0. Read the .txt inside the package to know why.
 
   * (130520) UO:Reader 0.87 - My tribute to InsideUO. This program can load followings uops:
-     ** [AnimationFrame]
-     ** [StringDictionary]
-     ** [LegacyTexture]
-     ** [Texture_uop Texture]
-     ** [Tileart]
-     ** [MultiCollection]
-     ** [EffectDefinitionCollection]
-     ** [LocalizedString]
-     ** [Hues]
-     ** [TerrainDefinition]
+     ** [[AnimationFrame]]
+     ** [[StringDictionary]]
+     ** [[LegacyTexture]]
+     ** [[Texture_uop Texture]]
+     ** [[Tileart]]
+     ** [[MultiCollection]]
+     ** [[EffectDefinitionCollection]]
+     ** [[LocalizedString]]
+     ** [[Hues]]
+     ** [[TerrainDefinition]]
      ** etc.
 
 
 Here you can see screenshots of how "Ultima Online:Stygian Abyss" could be:
 
-(120927):Added 2 images [CustomMAP]
+(120927):Added 2 images [[CustomMAP]]
 
 All programs i've made:
 
-Check the WIKI mainpage! -> [Main]
+Check the WIKI mainpage! -> [[Main]]
