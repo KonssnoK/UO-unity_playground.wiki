@@ -1,4 +1,5 @@
 *NEW!(141028)* Shroud of the Avatar Custom server report added to the wiki! 
+[[Hacking_SotA]]
 http://code.google.com/p/kprojects/wiki/Hacking_SotA
 
 (140128) From now on downloads will be put in the download directory on External links in the Home page.
