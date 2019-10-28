@@ -75,14 +75,14 @@ PPS: I bought the game, but i would wait to buy it again.. there are some things
 
 = ScreenShots =
 
-image::http://s16.postimg.org/xtvq09p11/Start.png[start]
+image::https://user-images.githubusercontent.com/10288926/67702725-8e652900-f9b2-11e9-9fd4-42e2565cb7f2.jpg[start]
 
-image::http://s16.postimg.org/fpspfmrcl/Character.png[start]
+image::https://user-images.githubusercontent.com/10288926/67702796-a8067080-f9b2-11e9-970e-2feb87e86059.jpg[start]
 
-image::http://s16.postimg.org/va03661h1/loading.png[start]
+image::https://user-images.githubusercontent.com/10288926/67702827-b6548c80-f9b2-11e9-8139-ef35852f6e06.jpg[start]
 
-image::http://s16.postimg.org/m7blz51px/Login.png[start]
+image::https://user-images.githubusercontent.com/10288926/67702844-c10f2180-f9b2-11e9-97f3-560e1fc708e4.jpg[start]
 
-image::http://s16.postimg.org/xky5acc8l/Login2.png[start]
+image::https://user-images.githubusercontent.com/10288926/67702873-cb312000-f9b2-11e9-9889-401b617187b1.jpg[start]
 
-image::http://s16.postimg.org/ke8patgj9/Login3.png[start]
+image::https://user-images.githubusercontent.com/10288926/67702902-d5ebb500-f9b2-11e9-8aa0-5febc18d89be.jpg[start]
