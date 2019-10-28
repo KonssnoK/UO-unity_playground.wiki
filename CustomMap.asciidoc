@@ -4,7 +4,7 @@
 Those screenshots show how ultima online would be if people with a little passion were  working on it.
 Unfortunatly this map is too "heavy" for the current SA Client, it causes crashed dued to the memory leaks still present in the client itself (since 2008).
 
-image::http://img580.imageshack.us/img580/414/varna.jpg[img]
+image::https://www.facebook.com/photo.php?fbid=10154854059305454&set=a.10154854058760454&type=3[img]
 image::http://img823.imageshack.us/img823/2913/valsharak.jpg[img]
 image::http://img822.imageshack.us/img822/640/trollep.jpg[img]
 image::http://img801.imageshack.us/img801/2150/passoasprarupe.jpg[img]
