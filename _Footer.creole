@@ -1,3 +1,5 @@
+*NEW!(191028)* 5Years! Restored images in both [[Hacking_SotA]] and [[Custom_Map]]
+
 *NEW!(141028)* Shroud of the Avatar Custom server report added to the wiki! 
 [[Hacking_SotA]]
 http://code.google.com/p/kprojects/wiki/Hacking_SotA
